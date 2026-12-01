@@ -286,11 +286,7 @@ I enjoy developing practical engineering solutions, from circuit design and comp
 
 ---
 
-## 📊 GitHub Statistics
 
-
-
----
 
 ## 🎯 Current Focus
 
