@@ -3,7 +3,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:07111F,40:075985,100:06B6D4&height=200&section=header&text=Electrical%20Engineering&fontSize=38&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Embedded%20Systems%20%7C%20IoT%20%7C%20AIoT%20%7C%20Automation&descSize=15&descAlignY=58" width="100%"/>
 
-# ⚡ Hi, I'm Prathmesh
+# ⚡ Hi, I'm Prathmesh Admile
 
 ### Electrical Engineering Student | Embedded Systems | IoT & AIoT | Industrial Automation
 
@@ -11,13 +11,10 @@
 
 <br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YOUR_USERNAME)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
-
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&style=for-the-badge&color=0891B2&label=PROFILE+VIEWS"/>
+[![Portfolio](https://img.shields.io/badge/Portfolio-prathameshadmile.me-06B6D4?style=for-the-badge&logo=google-chrome&logoColor=white)](https://prathameshadmile.me)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Prathmesh%20Admile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/prathmesh-admile/)
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YOUR_USERNAME)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:prathmeshadmile26@gmail.com)
 
 </div>
 
@@ -27,16 +24,16 @@
 
 I'm an **Electrical Engineering student** passionate about developing intelligent engineering solutions by combining electrical systems, electronics, embedded programming, and software technologies.
 
-My interests lie in building practical solutions in:
+My interests include:
 
-- ⚡ **Smart Energy Systems:** Solar energy management, inverter monitoring, and power distribution.
-- 🔌 **Embedded Systems:** ESP32, ESP8266, Arduino, and Raspberry Pi-based applications.
-- 🤖 **AIoT & Predictive Maintenance:** Intelligent monitoring, fault detection, and industrial applications.
-- 🏭 **Industrial Automation:** Induction motor monitoring, digital twins, and VFD-based control.
+- ⚡ **Smart Energy Systems:** Solar energy management, inverter monitoring, and intelligent power distribution.
+- 🔌 **Embedded Systems:** ESP32, ESP8266, Arduino, Raspberry Pi, and microcontroller-based applications.
+- 🤖 **AIoT & Predictive Maintenance:** Intelligent monitoring, fault detection, and sensor-based automation.
+- 🏭 **Industrial Automation:** Induction motor monitoring, digital twins, and VFD-based adaptive control.
 - 📡 **IoT Development:** Sensor integration, wireless communication, and real-time dashboards.
-- 💻 **Software Development:** Python, web applications, database integration, and visualization.
+- 💻 **Software Development:** Python, web applications, database integration, and data visualization.
 
-I enjoy taking projects from circuit design and component selection to programming, hardware integration, and working prototypes.
+I enjoy developing practical engineering solutions, from circuit design and component selection to embedded programming, hardware integration, PCB design, and working prototypes.
 
 ---
 
@@ -44,25 +41,25 @@ I enjoy taking projects from circuit design and component selection to programmi
 
 <div align="center">
 
-### Programming Languages
+### 💻 Programming Languages
 
 <img src="https://skillicons.dev/icons?i=c,cpp,python,php,html,css,js,mysql&theme=dark" />
 
-### Microcontrollers & Hardware Platforms
+### 🔧 Microcontrollers & Hardware Platforms
 
 <img src="https://skillicons.dev/icons?i=arduino,raspberrypi&theme=dark" />
 
 `ESP32` • `ESP8266` • `Arduino UNO` • `Arduino UNO Q` • `Raspberry Pi 4` • `MAX32690EVKIT`
 
-### IoT, Embedded & Communication
+### 📡 IoT, Embedded Systems & Communication
 
 `Embedded C/C++` • `UART` • `I2C` • `ADC` • `PWM` • `Bluetooth HC-05` • `Wi-Fi` • `Sensor Interfacing`
 
-### Sensors & Electronics
+### ⚡ Sensors & Electronics
 
-`PZEM-004T` • `ACS712` • `ADS1115` • `DHT11` • `DS18B20` • `Hall Effect Sensor` • `Flex Sensors` • `Vibration Sensors` • `Noise Sensors` • `Voltage Sensors`
+`PZEM-004T` • `ACS712` • `ADS1115` • `DHT11` • `DS18B20` • `Hall Effect Sensors` • `Flex Sensors` • `Vibration Sensors` • `Noise Sensors` • `Voltage Sensors`
 
-### Software & Development Tools
+### 🖥️ Software & Development Tools
 
 <img src="https://skillicons.dev/icons?i=vscode,git,github,flask,php,mysql,bootstrap&theme=dark" />
 
@@ -86,7 +83,7 @@ I enjoy taking projects from circuit design and component selection to programmi
 - Solar, battery, and grid monitoring.
 - Intelligent source priority management.
 - Six-channel relay control.
-- Real-time LCD and web dashboard.
+- LCD and web dashboard monitoring.
 
 **Technologies:** `ESP32` `Solar PV` `Relays` `IoT` `LCD`
 
@@ -98,9 +95,9 @@ I enjoy taking projects from circuit design and component selection to programmi
 **IoT-Based Self-Diagnosing Inverter and Intelligent Solar Energy Management System**
 
 - Electrical parameter monitoring.
-- Temperature and environmental sensing.
-- Vibration and noise monitoring.
-- Fault identification and system diagnostics.
+- Temperature monitoring.
+- Vibration and noise sensing.
+- Abnormal condition identification.
 - Intelligent energy management.
 
 **Technologies:** `ESP32` `PZEM` `DHT11` `Hall Sensor` `IoT`
@@ -116,7 +113,7 @@ I enjoy taking projects from circuit design and component selection to programmi
 **AIoT-Based Predictive Maintenance and Digital Twin System for Industrial Induction Motors**
 
 - Industrial motor health monitoring.
-- Real-time sensor data acquisition.
+- Multi-sensor data acquisition.
 - Browser-based digital twin visualization.
 - Predictive maintenance monitoring.
 - VFD-based adaptive motor control.
@@ -146,6 +143,8 @@ I enjoy taking projects from circuit design and component selection to programmi
 
 ### 🔋 Raspberry Pi Source Priority Management
 
+**Raspberry Pi-Based Source Priority Management System**
+
 - Grid, solar, and battery monitoring.
 - Four-channel voltage and current measurement.
 - Automatic source priority management.
@@ -158,6 +157,8 @@ I enjoy taking projects from circuit design and component selection to programmi
 <td width="50%" valign="top">
 
 ### 📊 Digital Energy Management System
+
+**Digital Energy Management System (DEMS)**
 
 - Smart electrical load management.
 - Relay-based load control.
@@ -173,7 +174,9 @@ I enjoy taking projects from circuit design and component selection to programmi
 <tr>
 <td width="50%" valign="top">
 
-### 🖐️ Indian Sign Language Recognition System
+### 🖐️ Indian Sign Language Recognition
+
+**Indian Sign Language Recognition and Voice Assistant System**
 
 - Five-flex-sensor gesture recognition.
 - Bluetooth-based data transmission.
@@ -186,7 +189,9 @@ I enjoy taking projects from circuit design and component selection to programmi
 </td>
 <td width="50%" valign="top">
 
-### 📈 Real-Time Signal Processing System
+### 📈 Real-Time Signal Processing
+
+**ESP8266-Based Real-Time Signal and Waveform Processing System**
 
 - Analog signal acquisition.
 - Raw waveform visualization.
@@ -204,9 +209,11 @@ I enjoy taking projects from circuit design and component selection to programmi
 
 ### 🎛️ Servo Motor Control System
 
+**ESP8266-Based Servo Motor Control System**
+
 - Serial-command-based servo control.
 - Angular position adjustment.
-- ESP8266-based control.
+- Microcontroller-based motor control.
 - External power supply integration.
 
 **Technologies:** `ESP8266` `Servo Motor` `PWM`
@@ -215,6 +222,8 @@ I enjoy taking projects from circuit design and component selection to programmi
 <td width="50%" valign="top">
 
 ### 🔌 Multi-Channel Voltage Monitoring
+
+**Multi-Channel Power Supply Voltage Monitoring System**
 
 - Multiple analog channel acquisition.
 - ADS1115-based voltage measurement.
@@ -230,6 +239,8 @@ I enjoy taking projects from circuit design and component selection to programmi
 <td width="50%" valign="top">
 
 ### 🌐 eYantra and Robotics Club Website
+
+**eYantra and Robotics Club Website**
 
 - Club activity management.
 - Student and team information.
@@ -275,6 +286,22 @@ I enjoy taking projects from circuit design and component selection to programmi
 
 ---
 
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true"/>
+
+<br/><br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night&hide_border=true" width="100%"/>
+
+</div>
+
+---
+
 ## 🎯 Current Focus
 
 - Developing intelligent IoT-based electrical systems.
@@ -289,9 +316,15 @@ I enjoy taking projects from circuit design and component selection to programmi
 
 I'm interested in collaborating on projects involving embedded systems, IoT, AIoT, renewable energy, and industrial automation.
 
-If you are passionate about building practical engineering solutions, let's connect and create something innovative!
-
 <div align="center">
+
+[![Portfolio](https://img.shields.io/badge/Visit%20My%20Portfolio-06B6D4?style=for-the-badge&logo=google-chrome&logoColor=white)](https://prathameshadmile.me)
+
+[![LinkedIn](https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/prathmesh-admile/)
+
+[![Email](https://img.shields.io/badge/Send%20Me%20an%20Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:prathmeshadmile26@gmail.com)
+
+<br/>
 
 ### ⚡ Engineering Ideas Into Intelligent Solutions ⚡
 
