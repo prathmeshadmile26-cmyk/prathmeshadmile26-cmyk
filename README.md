@@ -50,7 +50,7 @@ I enjoy taking projects from circuit design and component selection to programmi
 
 ### Microcontrollers & Hardware Platforms
 
-<img src="https://skillicons.dev/icons?i=arduino,raspberrypi,espressif&theme=dark" />
+<img src="https://skillicons.dev/icons?i=arduino,raspberrypi&theme=dark" />
 
 `ESP32` • `ESP8266` • `Arduino UNO` • `Arduino UNO Q` • `Raspberry Pi 4` • `MAX32690EVKIT`
 
@@ -64,7 +64,7 @@ I enjoy taking projects from circuit design and component selection to programmi
 
 ### Software & Development Tools
 
-<img src="https://skillicons.dev/icons?i=vscode,git,github,python,flask,php,mysql,bootstrap&theme=dark" />
+<img src="https://skillicons.dev/icons?i=vscode,git,github,flask,php,mysql,bootstrap&theme=dark" />
 
 `Arduino IDE` • `Tinkercad` • `PlatformIO` • `Serial Monitor` • `PCB Design` • `Flask` • `PHP` • `MySQL`
 
@@ -283,11 +283,7 @@ I enjoy taking projects from circuit design and component selection to programmi
 
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true"/>
 
-<br/>
-
-<img width="80%" src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true"/>
-
-<br/>
+<br/><br/>
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night&hide_border=true" width="100%"/>
 
